@@ -1,0 +1,31 @@
+<div class="page-wrapper">
+  <div class="container">
+
+    <h1>Disciplinas</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>ID</th>
+          <th>Código</th>
+          <th>Disciplina</th>
+          <th>Professor</th>
+          <th></th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let d of disciplinas">
+          <td>{{ d.id }}</td>
+          <td>{{ d.codigo }}</td>
+          <td>{{ d.descricao }}</td>
+          <td>{{ d.professor?.nome }}</td>
+          <td>
+            <button class="btn" (click)="abrir(d.id)">Abrir</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+
+  </div>
+</div>

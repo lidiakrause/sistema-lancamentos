@@ -1,0 +1,30 @@
+<div class="container">
+ <h1>Lançamentos — {{ lancamento.disciplina.descricao }}</h1>
+<h2>Aluno: {{ lancamento.aluno.nome }}</h2>
+
+  <div class="card">
+
+    <div class="linha">
+      <label>Nota 1º Bimestre:</label>
+      <input type="number" [(ngModel)]="lancamento.nota1Bim">
+    </div>
+
+    <div class="linha">
+      <label>Nota 2º Bimestre:</label>
+      <input type="number" [(ngModel)]="lancamento.nota2Bim">
+    </div>
+
+    <div class="linha">
+      <label>Faltas 1º Bimestre:</label>
+      <input type="number" [(ngModel)]="lancamento.faltas1Bim">
+    </div>
+
+    <div class="linha">
+      <label>Faltas 2º Bimestre:</label>
+      <input type="number" [(ngModel)]="lancamento.faltas2Bim">
+    </div>
+
+    <button (click)="salvar()">Salvar</button>
+
+  </div>
+</div>

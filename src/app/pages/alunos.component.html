@@ -1,0 +1,25 @@
+<div class="page-wrapper">
+  <div class="container">
+    <h1>Alunos cadastrados</h1>
+
+    <table>
+      <thead>
+        <tr>
+          <th>Nome</th>
+          <th>RA</th>
+          <th></th>
+        </tr>
+      </thead>
+
+      <tbody>
+        <tr *ngFor="let a of alunos">
+          <td>{{ a.nome }}</td>
+          <td>{{ a.ra }}</td>
+          <td>
+            <button class="btn" (click)="abrir(a.id)">Lançamentos</button>
+          </td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
+</div>
